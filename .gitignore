@@ -1,0 +1,10 @@
+# 自动忽略编译产物
+bin/
+obj/
+out/
+*.dll
+*.exe
+*.pdb
+*.user
+*.suo
+.vs/
